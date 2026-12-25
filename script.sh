@@ -1,1 +1,1 @@
-echo "release script from the tag"
+echo "release script from the pull request"
